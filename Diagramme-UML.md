@@ -1,1 +1,1 @@
-![https://github.com/robinp12/2048-Projet/blob/master/uml.png](UML)
+![](https://github.com/robinp12/2048-Projet/blob/master/uml.png?raw=true)
