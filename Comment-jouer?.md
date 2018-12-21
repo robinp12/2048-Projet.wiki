@@ -4,3 +4,6 @@ Notre 2048 va jusqu'à une valeur différente pour le quadrillage choisit.
 Par défaut le quadrillage est en 4x4, mais dès le début, une fenêtre pop-up s'ouvre et vous pouvez choisir de 2x2 à 9x9, vous ne pouvez plus changer en cours de jeu.
 
 Lien pour télécharger le jeu : 
+[Download](https://github.com/robinp12/2048-Projet/blob/master/2048.jar)
+Vous devrez télécharger la version de Java JDK suivante si vous ne l'avez pas dèjà : 
+[Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
