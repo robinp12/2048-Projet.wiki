@@ -3,7 +3,7 @@ Ils nous manquaient donc : - Le MVC
 -	Mettre l’uml à jour et le compléter 
 -	Au moins un thread
 -	Javadoc 
--	Une interface graphique( Tableau 2x2 à 9x19, cases couleur, bouton réinitialiser, flèches)
+-	Une interface graphique( Tableau 2x2 à 9x9, cases couleur, bouton réinitialiser, flèches)
 -	Junit
 -	Complexifier le 2018( Dimensions du tableau variable, Timer/Score)
 -	Résolutions de plusieurs bugs( Pas de fin de partie, erreur de fonctionnement…)
