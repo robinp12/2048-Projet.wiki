@@ -5,5 +5,6 @@ Par défaut le quadrillage est en 4x4, mais dès le début, une fenêtre pop-up 
 
 Lien pour télécharger le jeu : 
 [Download](https://github.com/robinp12/2048-Projet/blob/master/2048.jar)
+
 Vous devrez télécharger la version de Java JDK suivante si vous ne l'avez pas dèjà : 
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
